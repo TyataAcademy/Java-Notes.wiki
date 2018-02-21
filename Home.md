@@ -22,3 +22,11 @@ By using generics, programmers can implement generic algorithms that work on col
 
 Reference: 
 [Link](https://docs.oracle.com/javase/tutorial/java/generics/why.html)
+
+
+
+## Hibernate Criteria query vs Named Query: 
+Most of the time I have seen in my Enterprise projects that executing Criteria query produces timeout issue where as Named Query comparatively execute faster and fix those performance issues.
+
+
+ 
