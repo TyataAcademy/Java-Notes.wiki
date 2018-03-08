@@ -38,3 +38,8 @@ Hashset for String is absolutely working for storing unique Strings. When it com
 http://www.java2novice.com/java-collections-and-util/hashset/duplicate/
 
 ## Best way to convert list to comma separated string in java [duplicate]
+From Apache Commons library: import org.apache.commons.lang3.StringUtils
+
+Use: StringUtils.join(slist, ',');
+
+`Link : https://stackoverflow.com/questions/15815587/best-way-to-convert-list-to-comma-separated-string-in-java``
