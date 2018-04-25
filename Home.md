@@ -56,7 +56,7 @@ Below is an example code snippet of that.
 	}
 	if(ValidationTypes.SUCCESS == vr.getValidationType()){
 		throw new RollbackException();
-	}
+       }
 }catch(final Exception e){
 	uploadStatus = "Error";
 	hsCDao.saveUploadStatus(savedHsCId,uploadStatus);
