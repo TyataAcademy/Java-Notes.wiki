@@ -58,10 +58,12 @@ Below is an example code snippet of that.
 		throw new RollbackException();
        }
     }catch(final Exception e){
-	uploadStatus = "Error";
-	hsCDao.saveUploadStatus(savedHsCId,uploadStatus);
-	LOG.error("Unable to save. "+e);
-	vr.setValidationType(ValidationTypes.Error);
-	vr.setCode("Falied");
-	return vr;
+	    uploadStatus = "Error";
+	    hsCDao.saveUploadStatus(savedHsCId,uploadStatus);
+	    LOG.error("Unable to save. "+e);
+	    vr.setValidationType(ValidationTypes.Error);
+	    vr.setCode("Falied");
+	    return vr;
     }          
+
+In above under if condition it throw new RollbackException intentionally for testing purpose.
