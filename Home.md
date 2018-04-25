@@ -49,7 +49,7 @@ Sometime for testing purpose the proof of concept we need to intentionally creat
 
 Below is an example code snippet of that.
     
-try{
+    try{
 	for(PrtSevAr psaobj: psalist){
 		psa.setHsc(shcg);
 		psaDao.set(psa);
@@ -64,4 +64,4 @@ try{
 	vr.setValidationType(ValidationTypes.Error);
 	vr.setCode("Falied");
 	return vr;
-}        
+    }        
