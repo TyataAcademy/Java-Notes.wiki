@@ -64,4 +64,4 @@ Below is an example code snippet of that.
 	vr.setValidationType(ValidationTypes.Error);
 	vr.setCode("Falied");
 	return vr;
-}          
+    }          
