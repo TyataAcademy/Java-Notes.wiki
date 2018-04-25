@@ -57,11 +57,11 @@ Below is an example code snippet of that.
 	if(ValidationTypes.SUCCESS == vr.getValidationType()){
 		throw new RollbackException();
        }
-}catch(final Exception e){
+    }catch(final Exception e){
 	uploadStatus = "Error";
 	hsCDao.saveUploadStatus(savedHsCId,uploadStatus);
 	LOG.error("Unable to save. "+e);
 	vr.setValidationType(ValidationTypes.Error);
 	vr.setCode("Falied");
 	return vr;
-    }        
+}          
