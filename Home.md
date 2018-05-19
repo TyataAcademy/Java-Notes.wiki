@@ -73,7 +73,8 @@ Below is an example code snippet of that.
 
 In above under if condition it throw new RollbackException intentionally for testing purpose.
 
-## singleton design pattern Example:
+
+## Singleton design pattern Example
 
 1) One of the example is from DecisionTableReader. Where I think it parse jar file only once and collect all rate rule name in collection object at first place while jvm bounce. Since DecisionTableReader implement the method from the interface that usually executed once during jvm bounce. That's way the collection can be used and shared by each execution of different claim. Which means no need to spend time parsing rule jar each time claim process against DecisionTableReader to get that rule name collection.
 
