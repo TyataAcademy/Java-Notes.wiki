@@ -10,11 +10,11 @@ A Java compiler applies strong type checking to generic code and issues errors i
 
 Elimination of casts.
 The following code snippet without generics requires casting:
-
-   List list = new ArrayList();
-   list.add("hello");
-   String s = (String) list.get(0);
-   
+    
+    List list = new ArrayList();
+    list.add("hello");
+    String s = (String) list.get(0);
+       
 When re-written to use generics, the code does not require casting:
 
 `
